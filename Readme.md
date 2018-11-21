@@ -2,6 +2,7 @@
 Sapientia University project (android)
 
 Csapattagok:
+
     Kozma Imre
 
     Fabian Andrea - Edina
